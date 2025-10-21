@@ -1,0 +1,97 @@
+@charset "UTF-8"; /* para resolver problemas com caracteres especiais */
+
+.LOGO{/* CLASSE PARA O TAMANHO DA LOGO */
+    width: 10%;
+    height: 10%;
+}
+
+figure{
+    text-align: center;
+}
+
+.tamanhoBanner{
+    width: 100%;
+    height: 100%;
+}
+
+h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(230, 100, 14);
+}
+
+h2{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(168, 157, 4);
+}
+
+p{
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer{
+    background-color: chocolate;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: antiquewhite;
+    padding: 1%; /* espaço entre o conteúdo e a borda */
+}
+
+/* NAVEGAÇÃO AQUI */
+nav{/* formatando a parte navegável */
+    width: 100%;
+    height: 48px;
+    background-color: #ffd000;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav ul{/* formatando a lista que está dentro do NAV */
+    list-style: none; /* retirando as bolinhas da lista */
+    margin: 0;
+    padding: 0;
+    float: right; /* flutuando a lista para a direita */
+}
+
+nav ul li{
+    float: left; /* a ordem de chegada dos botões */
+}
+
+nav ul li a{/* propriedades do link */
+    color: #ffffff;
+    text-decoration: none;/* desativa o css */
+    padding: 15px;
+    display: block; /* transformar em blocos para movimentar na página */
+}
+
+nav ul li a:hover{/* evento quando passar o mouse no link */
+    background-color: chocolate;
+    transition: all .5s; /* tempo de efeito de transição */
+    border-radius: 10px;
+}
+
+/* css da página SERVICOS*/
+
+.imgClassServicos{/* classe para o tamanho das 3 imagens */
+    width: 100%; /* largura da imagem */
+    height: 100%; /* altura da imagem */
+}
+
+table{
+    width: 100%; /* largura da tabela pegando toda a tela */
+    text-align: center; /* centralizando o texto na tabela */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1em; /* fonte responsiva */
+    color: chocolate;
+    border-spacing: 0px;
+    margin: auto;
+    padding: 1%;
+}
+
+/* css da página PRODUTOS */
+
+.imgClassProdutos{/* classe para o tamanho das 3 imagens */
+    width: 70%; /* largura da imagem */
+    height: 70%; /* altura da imagem */
+}
